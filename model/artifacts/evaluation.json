@@ -1,0 +1,65 @@
+{
+  "test_period": "2020-04-01 to 2020-09-01 (never seen in training)",
+  "how_judged": "An alert fires after 15 consecutive flagged minutes. It catches a failure if it fires between 6 h before the logged start and the logged end. Any other alert is a false alarm.",
+  "threshold": 0.6863,
+  "rule": {
+    "failures_caught": 4,
+    "false_alarms": 10,
+    "per_failure": [
+      {
+        "failure_start": "2020-04-18 00:00:00",
+        "caught": true,
+        "first_alert": "2020-04-18 00:44:00",
+        "minutes_before_start": -44
+      },
+      {
+        "failure_start": "2020-05-29 23:30:00",
+        "caught": true,
+        "first_alert": "2020-05-29 23:43:00",
+        "minutes_before_start": -13
+      },
+      {
+        "failure_start": "2020-06-05 10:00:00",
+        "caught": true,
+        "first_alert": "2020-06-05 10:13:00",
+        "minutes_before_start": -13
+      },
+      {
+        "failure_start": "2020-07-15 14:30:00",
+        "caught": true,
+        "first_alert": "2020-07-15 14:47:00",
+        "minutes_before_start": -17
+      }
+    ]
+  },
+  "model": {
+    "failures_caught": 4,
+    "false_alarms": 17,
+    "per_failure": [
+      {
+        "failure_start": "2020-04-18 00:00:00",
+        "caught": true,
+        "first_alert": "2020-04-18 00:46:00",
+        "minutes_before_start": -46
+      },
+      {
+        "failure_start": "2020-05-29 23:30:00",
+        "caught": true,
+        "first_alert": "2020-05-29 23:55:00",
+        "minutes_before_start": -25
+      },
+      {
+        "failure_start": "2020-06-05 10:00:00",
+        "caught": true,
+        "first_alert": "2020-06-05 10:29:00",
+        "minutes_before_start": -29
+      },
+      {
+        "failure_start": "2020-07-15 14:30:00",
+        "caught": true,
+        "first_alert": "2020-07-15 12:03:00",
+        "minutes_before_start": 147
+      }
+    ]
+  }
+}
