@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/banner.png" alt="RailGuard: catching air leaks on a Porto metro train, live, from its compressor sensors" width="100%"></p>
 
-**Live dashboard:** [railguard-shahad.streamlit.app]
+**Live dashboard:** [railguard-shahad.streamlit.app](https://railguard-shahad.streamlit.app/)
 
 RailGuard is a real-time streaming pipeline for IDS 706 (Duke MIDS, Fall 2026). Sensor readings from a metro train's air compressor flow through Apache Kafka. Three consumers store them, watch for air leaks with a rule, and score them with an anomaly model. A Streamlit dashboard shows the result live.
 
